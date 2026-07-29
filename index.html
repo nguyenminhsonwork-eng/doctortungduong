@@ -877,6 +877,12 @@
                         <div id="feedback-slider"
                             class="relative w-full aspect-[15/18] rounded-2xl overflow-hidden border border-brand-goldsand/30 shadow-inner group">
                             <!-- Slides -->
+                             <div class="feedback-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100">
+                                <img src="../img/Feedback4.webp" alt="Phản hồi khách hàng 4" class="w-full h-full object-cover" loading="lazy">
+                            </div>
+                            <div class="feedback-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100">
+                                <img src="../img/Feedback5.webp" alt="Phản hồi khách hàng 5" class="w-full h-full object-cover" loading="lazy">
+                            </div>
                             <div class="feedback-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100">
                                 <img src="../img/Feedback1.jpg" alt="Phản hồi khách hàng 1" class="w-full h-full object-cover" loading="lazy">
                             </div>
@@ -1209,6 +1215,9 @@
                                     <a href="https://wa.me/84964392771" target="_blank"
                                         class="text-xs font-extrabold text-emerald-400 hover:underline">WhatsApp: +84
                                         964 392771</a>
+                                        <a href="https://wa.me/0852131233" target="_blank"
+                                        class="text-xs font-extrabold text-emerald-400 hover:underline">WhatsApp: +84
+                                        085 2131233</a>
                                 </div>
                             </div>
 
@@ -1590,8 +1599,8 @@
             { id: 51, name: "Back Liposuction (Combined with Major Surgery) - Hút mỡ vùng lưng (Kết hợp cùng ca đại phẫu khác)", price: 1500, category: "body" },
             { id: 52, name: "Thigh Liposuction - Hút mỡ vùng đùi săn chắc quyến rũ", price: 2000, category: "body" },
             { id: 53, name: "Thigh Liposuction (Combined with Major Surgery) - Hút mỡ vùng đùi (Kết hợp cùng ca đại phẫu khác)", price: 1700, category: "body" },
-            { id: 54, name: "Tummy Tuck with Umbilical Repositioning - Tạo hình thành bụng (Tummy Tuck) kết hợp chuyển rốn thẩm mỹ", price: 2000, category: "body" },
-            { id: 55, name: "Abdominal Liposuction (Upper, Lower, Flanks) - Hút mỡ bụng toàn diện (Bụng trên, bụng dưới, hai bên hông eo)", price: 2500, category: "body" },
+            { id: 54, name: "Tummy Tuck with Umbilical Repositioning - Tạo hình thành bụng (Tummy Tuck) kết hợp chuyển rốn thẩm mỹ", price: 2500, category: "body" },
+            { id: 55, name: "Abdominal Liposuction (Upper, Lower, Flanks) - Hút mỡ bụng toàn diện (Bụng trên, bụng dưới, hai bên hông eo)", price: 3000, category: "body" },
             { id: 56, name: "Abdominoplasty with Liposuction - Tạo hình thành bụng toàn thể kết hợp hút mỡ eo hông", price: 3500, category: "body" },
             { id: 57, name: "Arm lift - Phẫu thuật căng da nội soi bắp tay chảy xệ", price: 1500, category: "body" },
             { id: 58, name: "Arm liposuction & lift - Combo hút mỡ kết hợp phẫu thuật căng da bắp tay", price: 1800, category: "body" },
@@ -3172,7 +3181,7 @@
                         </div>
                     </div>
                     <div class="col-span-12 sm:col-span-3 text-right font-black text-brand-goldtext text-sm sm:text-base border-t sm:border-t-0 border-brand-goldsand/20 pt-2 sm:pt-0">
-                        <span class="text-brand-gold text-xs font-semibold mr-1">USD</span>$${service.price.toLocaleString()}
+                        <span class="text-brand-gold text-xs font-semibold mr-1"></span>$${service.price.toLocaleString()}
                     </div>
                 `;
                 tableBody.appendChild(row);
