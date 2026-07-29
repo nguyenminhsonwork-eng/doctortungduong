@@ -101,17 +101,7 @@
 
                 <!-- FLAT MULTI-LANGUAGE SELECTOR (Dãy cờ trực tiếp, không dùng dropdown) -->
                 <div class="flex items-center gap-2 bg-black/10 px-3 py-1.5 rounded-full border border-white/5">
-                    <!-- Vietnam Flag -->
-                    <button onclick="setLanguage('vi')" id="flag-vi" title="Tiếng Việt"
-                        class="w-6 h-4 transition transform hover:scale-110 focus:outline-none rounded-sm overflow-hidden border-2 border-brand-gold shadow-md scale-110">
-                        <svg class="w-full h-full object-cover" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="30" height="20" fill="#da251d"></rect>
-                            <polygon
-                                points="15,4 16.18,7.62 20,7.62 16.91,9.88 18.09,13.5 15,11.25 11.91,13.5 13.09,9.88 10,7.62 13.82,7.62"
-                                fill="#ffff00"></polygon>
-                        </svg>
-                    </button>
-                    <!-- English (UK) Flag -->
+                                        <!-- English (UK) Flag -->
                     <button onclick="setLanguage('en')" id="flag-en" title="English"
                         class="w-6 h-4 transition transform hover:scale-110 focus:outline-none rounded-sm overflow-hidden border-2 border-transparent">
                         <svg class="w-full h-full object-cover" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
@@ -127,6 +117,17 @@
                             </g>
                         </svg>
                     </button>
+                    <!-- Vietnam Flag -->
+                    <button onclick="setLanguage('vi')" id="flag-vi" title="Tiếng Việt"
+                        class="w-6 h-4 transition transform hover:scale-110 focus:outline-none rounded-sm overflow-hidden border-2 border-brand-gold shadow-md scale-110">
+                        <svg class="w-full h-full object-cover" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="30" height="20" fill="#da251d"></rect>
+                            <polygon
+                                points="15,4 16.18,7.62 20,7.62 16.91,9.88 18.09,13.5 15,11.25 11.91,13.5 13.09,9.88 10,7.62 13.82,7.62"
+                                fill="#ffff00"></polygon>
+                        </svg>
+                    </button>
+
                     <!-- China Flag -->
                     <button onclick="setLanguage('zh')" id="flag-zh" title="简体中文"
                         class="w-6 h-4 transition transform hover:scale-110 focus:outline-none rounded-sm overflow-hidden border-2 border-transparent">
@@ -1214,7 +1215,7 @@
                                         data-i18n="wa_intl_title">Hỗ trợ quốc tế qua WhatsApp</span>
                                     <a href="https://wa.me/84964392771" target="_blank"
                                         class="text-xs font-extrabold text-emerald-400 hover:underline">WhatsApp: +84
-                                        964 392771</a></br>
+                                        964 392771</a><br>
                                         <a href="https://wa.me/0852131233" target="_blank"
                                         class="text-xs font-extrabold text-emerald-400 hover:underline">WhatsApp: +84
                                         085 2131233</a>
