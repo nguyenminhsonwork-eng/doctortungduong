@@ -3034,9 +3034,8 @@
         }
 
         window.addEventListener('DOMContentLoaded', () => {
-            // Tự động phát hiện và áp dụng ngôn ngữ mặc định của thiết bị khách hàng
-            const detectedLang = autoDetectDeviceLanguage();
-            setLanguage(detectedLang);
+            // Ngôn ngữ mặc định khi load trang: English
+            setLanguage('en');
 
             // Khởi tạo bảng giá & trình feedback slider phản hồi khách hàng
             renderServices(SERVICES_DATABASE);
