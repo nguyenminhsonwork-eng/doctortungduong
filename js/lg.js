@@ -1157,7 +1157,7 @@
         //DICTIONARY.ms = DICTIONARY.en;
         //DICTIONARY.ph = DICTIONARY.en; 
 
-        let activeLang = 'vi';
+        let activeLang = 'en';
         let currentCategory = 'all';
 
         // Tự động nhận diện ngôn ngữ thiết bị của người dùng khi load trang
@@ -1179,7 +1179,7 @@
             } catch (e) {
                 console.error("Lỗi tự động nhận diện ngôn ngữ:", e);
             }
-            return 'vi'; // Default fallback
+            return 'en'; // Default fallback
         }
 
         // Thiết lập ngôn ngữ hoạt động và cập nhật giao diện trực quan
